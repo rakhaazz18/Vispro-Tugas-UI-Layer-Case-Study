@@ -1,0 +1,9 @@
+@echo off
+echo Starting Compass App...
+echo Changing to app directory...
+cd /d "%~dp0"
+echo Current directory: %CD%
+echo.
+echo Running Flutter app on Chrome...
+flutter run -d chrome
+pause
